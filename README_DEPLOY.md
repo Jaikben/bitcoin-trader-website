@@ -1,4 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Privacy and Risk Notice | Bitcoin Trader</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="style.css" /></head>
-<body><header class="site-header"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="Bitcoin Trader logo" /><span>Bitcoin Trader</span></a><nav class="nav-links"><a href="index.html">Home</a></nav></header><main class="section-pad"><section class="download-box" style="text-align:left;"><p class="eyebrow">Privacy and risk notice</p><h1 style="font-size:clamp(2.2rem,5vw,4rem);">Bitcoin Trader notice</h1><p>Bitcoin Trader is a trading app landing page and does not collect API credentials through this website. Users enter their own Bitstamp API credentials inside the Android app.</p><p>Crypto trading involves financial risk. Technical indicators can produce false signals and past performance does not guarantee future results. Use small size, understand fees and disable exchange withdrawals on API keys where possible.</p><p>This website and app are not financial advice, investment advice or a promise of profit.</p><a class="btn btn-secondary" href="index.html">Back to website</a></section></main></body></html>
+# Bitcoin Trader Website
+
+Static landing page for the Bitcoin Trader Android app.
+
+## Add your APK
+
+Place your Android APK in the same folder as `index.html` and name it:
+
+```text
+app.apk
+```
+
+The website download button will then work automatically.
+
+## Free hosting with GitHub Pages
+
+1. Create a new GitHub repository, for example `bitcoin-trader-website`.
+2. Upload these files to the root of the repository.
+3. Go to repository `Settings`.
+4. Open `Pages`.
+5. Choose `Deploy from branch`.
+6. Select branch `main` and folder `/root`.
+7. Save.
+
+## Important
+
+Keep the risk disclaimer. Crypto trading involves financial risk and the app should not be promoted as guaranteed profitable.
